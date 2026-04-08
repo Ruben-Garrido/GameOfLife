@@ -30,6 +30,7 @@ h1 {
 .btn:hover {
     background-color: #45a049;
 }
+
 .buttons-container {
     display: flex;
     justify-content: center;
@@ -68,7 +69,6 @@ h1 {
 .btn-pause:hover {
     background-color: #e68900;
 }
-
 
 canvas {
     border: 2px solid #333;

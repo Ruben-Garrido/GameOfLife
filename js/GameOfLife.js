@@ -158,4 +158,3 @@ function gameOflife (grid){
 }
 
 //drawGrid(currentGrid);
-
